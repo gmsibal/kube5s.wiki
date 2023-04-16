@@ -33,3 +33,6 @@ Tools - Version
 * tmux (terminal multiplexer)  - v3.0a-2
   - to install tmux if not yet
     > sudo apt-get install tmux
+
+  - `tmux` helpful shortcut 
+  - take note that `prefix` is `ctrl+ b` 
