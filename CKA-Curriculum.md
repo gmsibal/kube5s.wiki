@@ -16,6 +16,27 @@ Studies perform here are based on the administration [CKA Curriculum v1.26](http
 * Understand how resource limits can affect Pod scheduling
 * Awareness of manifest management and common templating tools
 
+### 20% - Services & Networking
+* Understand host networking configuration on the cluster nodes
+* Understand connectivity between pods
+* Understand ClusterIP, NodePort, LoadBalancer services types and endpoints
+* Know how to use Ingress controllers and Ingress resources
+* Know how to configure and use CoreDNS
+* Choose an appropriate container network interface plugin
+
+### 20% - Storage
+* Understand storage classes, persistent volumes
+* Understand volume mode, access modes and reclaim policies for volumes
+* Understand persistent volume claims primitive
+* Know how to configure applications with persistent storage
+
+### 30% - Troubleshooting
+* Evaluate cluster and node logging
+* Understand how to monitor applications
+* Manage container stdout & stderr logs
+* Troubleshoot application failure
+* Troubleshoot cluster component failure
+* Troubleshoot networking
 
 
 
