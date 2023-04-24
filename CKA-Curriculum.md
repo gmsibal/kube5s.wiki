@@ -2,7 +2,7 @@ Studies perform here are based on the administration [CKA Curriculum v1.26](http
 
 ### 25%  - Cluster Architecture, Installation & Configuration
 * Manage role based access control (RBAC) 
-* Use kubeadm to install a basic cluster - [installation steps](https://github.com/gmsibal/kube5s/blob/main/kubeadm_installation.txt) and [cni plugins](https://github.com/gmsibal/kube5s/blob/main/flannel.sh)
+* Use kubeadm to install a basic cluster - [installation steps](https://github.com/gmsibal/kube5s/blob/main/kubeadm_installation.txt) and [cni plugins](https://github.com/gmsibal/kube5s/blob/main/flannel.sh) / [config](https://github.com/gmsibal/kube5s/blob/main/kube-flannel.yml)
 * Manage a highly-available Kubernetes cluster
 * Provision underlying infrastructure to deploy a Kubernetes cluster
 * Perform a version upgrade on a Kubernetes cluster using kubeadm
