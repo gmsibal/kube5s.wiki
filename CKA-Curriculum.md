@@ -6,7 +6,7 @@ Studies perform here are based on the administration [CKA Curriculum v1.26](http
 * Manage a highly-available Kubernetes cluster
 * Provision underlying infrastructure to deploy a Kubernetes cluster
 * Perform a version upgrade on a Kubernetes cluster using kubeadm
-* Implement etcd backup and restore
+* Implement etcd backup and restore - [backup and restore textfile](https://github.com/gmsibal/kube5s/blob/main/etcdbackup.txt)
 
 ### 15% - Workloads & Scheduling
 * Understand deployments and how to perform rolling update and rollbacks
