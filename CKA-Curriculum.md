@@ -1,8 +1,8 @@
 Studies perform here are based on the administration [CKA Curriculum v1.26](https://github.com/cncf/curriculum/blob/master/CKA_Curriculum_v1.26.pdf)
 
 ### 25%  - Cluster Architecture, Installation & Configuration
-* Manage role based access control (RBAC)
-* Use kubeadm to install a basic cluster
+* Manage role based access control (RBAC) 
+* Use kubeadm to install a basic cluster - [installation steps](https://github.com/gmsibal/kube5s/blob/main/kubeadm_installation.txt)
 * Manage a highly-available Kubernetes cluster
 * Provision underlying infrastructure to deploy a Kubernetes cluster
 * Perform a version upgrade on a Kubernetes cluster using kubeadm
