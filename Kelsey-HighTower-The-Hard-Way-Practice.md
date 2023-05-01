@@ -5,7 +5,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 * [coredns](https://github.com/coredns/coredns) v1.8.3
 * [cni](https://github.com/containernetworking/cni) v0.9.1
 * [etcd](https://github.com/etcd-io/etcd) v3.4.15
-## Nodes and Bootstraps IPS
+# Nodes and Bootstraps IPS
 * Controller
 > 192.168.56.11
 > 192.168.56.12
@@ -20,7 +20,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 
 
-## Provisioning the Certifcates
+# Provisioning the Certifcates
 - -csr.json = user input json
 - .csr = request
 - -key.pem = private keys
@@ -55,7 +55,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ###  The Service Account Key Pair
 - kcm leverages a key pair to generate and sign service account tokens
 >service-account-key.pem  service-account.pem
-## Distribute the keys
+# Distribute the keys
 - The `kube-proxy`, `kube-controller-manager`, `kube-scheduler`, and `kubelet` client certificates will be used to generate client authentication configuration files
 ### Controller instances (kube-api)
 >  ca.pem ca-key.pem kubernetes-key.pem kubernetes.pem service-account-key.pem service-account.pem
