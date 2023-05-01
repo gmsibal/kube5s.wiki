@@ -5,3 +5,22 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 * [coredns](https://github.com/coredns/coredns) v1.8.3
 * [cni](https://github.com/containernetworking/cni) v0.9.1
 * [etcd](https://github.com/etcd-io/etcd) v3.4.15
+
+
+## Provisioning the Certifcates
+Client and Server Certificates
+ ca-key.pem
+ ca.pem
+The Admin Client Certificate
+ admin-key.pem
+ admin.pem
+The Kubelet Client Certificates 
+ worker-0-key.pem
+ worker-0.pem
+ worker-1-key.pem
+ worker-1.pem
+ The Controller Manager Client Certificate
+ The Kube Proxy Client Certificate
+ The Scheduler Client Certificate
+ The Kubernetes API Server Certificate
+ The Service Account Key Pair
