@@ -34,7 +34,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 >  admin-key.pem
 >  admin.pem
 ### The Kubelet Client Certificates 
-- for Node Authorizer requirements, notice the CN system:node:<nodeName>
+- certificate for each Kubernetes worker node that meets the Node Authorizer requirements, notice the CN system:node:<nodeName>
 > worker1-key.pem
 > worker1.pem
 > worker2-key.pem
@@ -56,8 +56,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 - kcm leverages a key pair to generate and sign service account tokens
 >service-account-key.pem  service-account.pem
 ## Distribute the keys
-### Controller instances
->  ca.pem ca-key.pem kubernetes-key.pem kubernetes.pem service-account-key.pem service-account.pem
-### Worker Instances
->  ca.pem work worker1.pem worker1-key.pem worker2-key.pem worker2.pem
 - The `kube-proxy`, `kube-controller-manager`, `kube-scheduler`, and `kubelet` client certificates will be used to generate client authentication configuration files
+### Controller instances (kube-api)
+>  ca.pem ca-key.pem kubernetes-key.pem kubernetes.pem service-account-key.pem service-account.pem
+### Worker Instances (
+>  ca.pem work worker1.pem worker1-key.pem worker2-key.pem worker2.pem
