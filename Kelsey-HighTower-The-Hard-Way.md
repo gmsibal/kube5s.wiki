@@ -19,8 +19,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > worker1.pem
 > worker2-key.pem
 > worker2.pem
- The Controller Manager Client Certificate
- The Kube Proxy Client Certificate
- The Scheduler Client Certificate
- The Kubernetes API Server Certificate
- The Service Account Key Pair
+###  The Controller Manager Client Certificate
+### The Kube Proxy Client Certificate
+###  The Scheduler Client Certificate
+###  The Kubernetes API Server Certificate
+###  The Service Account Key Pair
