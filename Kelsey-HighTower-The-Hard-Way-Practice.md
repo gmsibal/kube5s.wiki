@@ -65,4 +65,6 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ***
 
 # Generating Kubernetes Configuration Files (kubeconfigs)
-##  
+##  Kubelet configs
+
+ 
