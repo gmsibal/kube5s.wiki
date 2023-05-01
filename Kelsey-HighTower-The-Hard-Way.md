@@ -13,6 +13,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 >  ca.pem
 ## Client and Server Certificates
 ### The Admin Client Certificate
+- client certificate for Kubernetes admin user
 >  admin-key.pem
 >  admin.pem
 ### The Kubelet Client Certificates 
