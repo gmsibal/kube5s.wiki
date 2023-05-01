@@ -8,6 +8,10 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 
 ## Provisioning the Certifcates
+- -csr.json = user input json
+- .csr = request
+- -key.pem = private keys
+- -.pem = public keys
 ## Certificate Authority
 >  ca-key.pem
 >  ca.pem
@@ -24,7 +28,10 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > worker2.pem
 ###  The Controller Manager Client Certificate
 - kube-controller-manager client certificate and private key
+> kube-controller-manager-key.pem  kube-controller-manager.pem
 ### The Kube Proxy Client Certificate
+- kube-proxy client certificate and private key
+> kube-proxy-key.pem  kube-proxy.pem
 ###  The Scheduler Client Certificate
 ###  The Kubernetes API Server Certificate
 ###  The Service Account Key Pair
