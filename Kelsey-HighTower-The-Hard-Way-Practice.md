@@ -18,6 +18,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > 10.0.2.15/24
 
 
+***
+
 
 # Provisioning the Certifcates
 - -csr.json = user input json
@@ -63,6 +65,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 ***
 
+***
+
 # Generating Kubernetes Configuration Files (kubeconfigs)
 - notice that setting the **set-cluster** uses `ca.pem` and then setting the **set-credentials** uses `client cert and key` per service per config files
 1. kubectl config set-cluster
@@ -89,6 +93,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 - appropriate kube-controller-manager and kube-scheduler kubeconfig files to each controller instance
 
 ***
+
+***
 # Data Encryption config and key
 - generate an encryption key and an encryption config) suitable for encrypting Kubernetes Secrets
 ## Encrpytion key
@@ -99,6 +105,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ## Distribute the keys
 - copy encryption-config.yaml encryption config file to each controller  
 
+
+***
 
 ***
 # Bootstrapping the ETCD cluster
