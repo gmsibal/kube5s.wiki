@@ -121,3 +121,9 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 ***
 # Bootstrapping the Kubernetes Control Plane
+* Create folders
+* Download and Install the Kubernetes Controller Binaries
+> kube-apiserver kube-controller-manager kube-scheduler kubectl 
+> sudo mv to /usr/local/bin
+
+##Configure the Kubernetes API Server
