@@ -97,3 +97,5 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ## Encryption config file 
 - the encryption-config.yaml encryption config file
 > encryption-config.yaml
+## Distribute the keys
+- copy encryption-config.yaml encryption config file to each controller  
