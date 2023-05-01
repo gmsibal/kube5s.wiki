@@ -102,5 +102,5 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 ***
 # Bootstrapping the ETCD cluster
-## _Download _and _Install _the etcd binaries
-## _Configure _the etcd Server
+## Download and Install the etcd binaries
+## Configure the etcd Server
