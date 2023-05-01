@@ -8,8 +8,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 # Nodes and Bootstraps IPS
 * Controller
 > 192.168.56.11
-> 192.168.56.12
-> 192.168.56.13
+> 192.168.56.12 
 * Worker
 > 192.168.56.21
 > 192.168.56.22
