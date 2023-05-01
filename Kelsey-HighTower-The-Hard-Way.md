@@ -16,6 +16,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 >  admin-key.pem
 >  admin.pem
 ### The Kubelet Client Certificates 
+- for Node Authorizer requirements
 > worker1-key.pem
 > worker1.pem
 > worker2-key.pem
