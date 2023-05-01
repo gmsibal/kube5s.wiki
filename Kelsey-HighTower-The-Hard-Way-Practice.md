@@ -61,3 +61,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 >  ca.pem ca-key.pem kubernetes-key.pem kubernetes.pem service-account-key.pem service-account.pem
 ### Worker Instances (kubelets per node) and ca public key
 >  ca.pem work worker1.pem worker1-key.pem worker2-key.pem worker2.pem
+
+***
+
+## Generating Kubernetes Configuration Files for Authentication (kubeconfigs)
