@@ -126,4 +126,4 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > kube-apiserver kube-controller-manager kube-scheduler kubectl 
 > sudo mv to /usr/local/bin
 
-##Configure the Kubernetes API Server
+## Configure the Kubernetes API Server
