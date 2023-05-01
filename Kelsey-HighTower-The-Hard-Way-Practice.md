@@ -115,3 +115,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 * Start the etcd Server
 * Verification 
 > ETCDCTL_API=3 etcdctl member list --endpoints=https://127.0.0.1:2379 --cacert=/etc/etcd/ca.pem --cert=/etc/etcd/kubernetes.pem --key=/etc/etcd/kubernetes-key.pem
+
+
+***
+
+***
