@@ -93,7 +93,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 # Data Encryption config and key
 - generate an encryption key and an encryption config) suitable for encrypting Kubernetes Secrets
 ## Encrpytion key
-- generate an encryption key
+- generate an encryption key `head -c 32 /dev/urandom | base64`
 ## Encryption config file 
 - the encryption-config.yaml encryption config file
 > encryption-config.yaml
