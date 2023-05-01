@@ -89,3 +89,11 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 - appropriate `kubelet`and `kube-proxy` kubeconfig files to each worker instance
 - appropriate kube-controller-manager and kube-scheduler kubeconfig files to each controller instance
 
+***
+# Data Encryption config and key
+- generate an encryption key and an encryption config) suitable for encrypting Kubernetes Secrets
+## Encrpytion key
+- generate an encryption key
+## Encryption config file 
+- the encryption-config.yaml encryption config file
+> encryption-config.yaml
