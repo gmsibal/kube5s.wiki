@@ -73,5 +73,5 @@ notice that setting the **set-cluster** uses `ca.pem` and then setting the **set
 - kubeconfig file for the kube-proxy service
 > kube-proxy.kubeconfig
 ##  Kube Controller Manager configs
-- kubeconfig file for the kube-controller-manager service
+- kubeconfig file for the kube-controller-manager service, note this uses `loopback`
 > kube-controller-manager.kubeconfig
