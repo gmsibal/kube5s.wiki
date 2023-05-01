@@ -15,7 +15,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > 192.168.56.22
 * CP bootstrap
 > -hostname=10.32.0.1
-- from cfssl gencert -ca=ca.pem -ca-key=ca-key.pem -config=ca-config.json -profile=kubernetes -hostname=${KUBERNETES_HOSTNAMES},10.32.0.1,192.168.56.11,192.168.56.12,192.168.56.13,127.0.0.1,10.0.2.15 kubernetes-csr.json | cfssljson -bare kubernetes
+- from cfssl gencert -ca=ca.pem -ca-key=ca-key.pem -config=ca-config.json -profile=kubernetes -hostname=${KUBERNETES_HOSTNAMES},``**10.32.0.1**``,192.168.56.11,192.168.56.12,192.168.56.13,127.0.0.1,10.0.2.15 kubernetes-csr.json | cfssljson -bare kubernetes
 *external IP
 > 10.0.2.15/24
 
