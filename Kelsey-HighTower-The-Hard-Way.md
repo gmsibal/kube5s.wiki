@@ -21,7 +21,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 >  admin-key.pem
 >  admin.pem
 ### The Kubelet Client Certificates 
-- for Node Authorizer requirements
+- for Node Authorizer requirements, notice the CN system:node:<nodeName>
 > worker1-key.pem
 > worker1.pem
 > worker2-key.pem
@@ -33,5 +33,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 - kube-proxy client certificate and private key
 > kube-proxy-key.pem  kube-proxy.pem
 ###  The Scheduler Client Certificate
+- kube-scheduler client certificate and private key
+> kube-scheduler-key.pem  kube-scheduler.pem
 ###  The Kubernetes API Server Certificate
 ###  The Service Account Key Pair
