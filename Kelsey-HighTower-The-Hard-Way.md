@@ -5,14 +5,18 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 * [coredns](https://github.com/coredns/coredns) v1.8.3
 * [cni](https://github.com/containernetworking/cni) v0.9.1
 * [etcd](https://github.com/etcd-io/etcd) v3.4.15
-## Controller Nodes and IPS
+## Nodes and Bootstraps IPS
 * Controller
 > 192.168.56.11
 > 192.168.56.12
+> 192.168.56.13
 * Worker
 > 192.168.56.21
 > 192.168.56.22
-
+* CP bootstrap
+> -hostname=10.32.0.1
+*external IP
+- 10.0.2.15/24
 ## Provisioning the Certifcates
 - -csr.json = user input json
 - .csr = request
