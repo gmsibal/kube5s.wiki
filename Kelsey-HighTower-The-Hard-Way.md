@@ -8,9 +8,10 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 
 ## Provisioning the Certifcates
-### Client and Server Certificates
+## Certificate Authority
 >  ca-key.pem
 >  ca.pem
+## Client and Server Certificates
 ### The Admin Client Certificate
 >  admin-key.pem
 >  admin.pem
