@@ -67,7 +67,11 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 # Generating Kubernetes Configuration Files (kubeconfigs)
 notice that setting the **set-cluster** uses `ca.pem` and then setting the **set-credentials** uses `client cert and key` per service per config files
 ##  Kubelet configs
-- for Kubelets the client certificate matching the Kubelet's node name must be used
+- for Kubeets the client certificate matching the Kubelet's node name must be used
 > worker1.kubeconfig
-##  KubeProxy configs
--kubeconfig file for the kube-proxy service
+##  Kubeproxy configs
+- kubeconfig file for the kube-proxy service
+> kube-proxy.kubeconfig
+##  Kube Controller Manager configs
+- kubeconfig file for the kube-controller-manager service
+> kube-controller-manager.kubeconfig
