@@ -73,7 +73,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ##  Kubelet configs
 - for Kubeets the client certificate matching the Kubelet's node name must be used, this uses the `kube-api ip`
 > worker1.kubeconfig
-##  Kubeproxy configs
+##  Kube Proxy configs
 - kubeconfig file for the kube-proxy service, this uses the `kube-api ip`
 > kube-proxy.kubeconfig
 ##  Kube Controller Manager configs
