@@ -9,16 +9,16 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 ## Provisioning the Certifcates
 ### Client and Server Certificates
- ca-key.pem
- ca.pem
-The Admin Client Certificate
- admin-key.pem
- admin.pem
-The Kubelet Client Certificates 
- worker-0-key.pem
- worker-0.pem
- worker-1-key.pem
- worker-1.pem
+>  ca-key.pem
+>  ca.pem
+### The Admin Client Certificate
+>  admin-key.pem
+>  admin.pem
+### The Kubelet Client Certificates 
+> worker1-key.pem
+> worker1.pem
+> worker2-key.pem
+> worker2.pem
  The Controller Manager Client Certificate
  The Kube Proxy Client Certificate
  The Scheduler Client Certificate
