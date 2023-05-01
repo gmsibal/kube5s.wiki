@@ -85,3 +85,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ## Admin User config
 -  kubeconfig file for the admin user
 > admin.kubeconfig
+## Distribute the keys
+- appropriate `kubelet`and `kube-proxy` kubeconfig files to each worker instance
+- appropriate kube-controller-manager and kube-scheduler kubeconfig files to each controller instance
+
