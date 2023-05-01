@@ -65,16 +65,23 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ***
 
 # Generating Kubernetes Configuration Files (kubeconfigs)
-notice that setting the **set-cluster** uses `ca.pem` and then setting the **set-credentials** uses `client cert and key` per service per config files
+- notice that setting the **set-cluster** uses `ca.pem` and then setting the **set-credentials** uses `client cert and key` per service per config files
+1. kubectl config set-cluster
+2. kubectl config set-credentials
+3. kubectl config set-context
+4. kubectl config use-context 
 ##  Kubelet configs
-- for Kubeets the client certificate matching the Kubelet's node name must be used, this uses `kube-api ip`
+- for Kubeets the client certificate matching the Kubelet's node name must be used, this uses the `kube-api ip`
 > worker1.kubeconfig
 ##  Kubeproxy configs
-- kubeconfig file for the kube-proxy service, this uses `kube-api ip`
+- kubeconfig file for the kube-proxy service, this uses the `kube-api ip`
 > kube-proxy.kubeconfig
 ##  Kube Controller Manager configs
-- kubeconfig file for the kube-controller-manager service, note this uses `loopback`
+- kubeconfig file for the kube-controller-manager service, note this uses the `loopback`
 > kube-controller-manager.kubeconfig
 ##  Kube Scheduler configs
--  kubeconfig file for the kube-scheduler service, note this uses `loopback`
+-  kubeconfig file for the kube-scheduler service, note this uses the `loopback`
 > kube-scheduler.kubeconfig
+## Admin User config
+-  kubeconfig file for the admin user
+> admin.kubeconfig
