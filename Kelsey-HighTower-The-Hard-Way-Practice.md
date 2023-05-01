@@ -127,3 +127,23 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > sudo mv to /usr/local/bin
 
 ## Configure the Kubernetes API Server
+> move `ca.pem` `ca-key.pem` `kubernetes-key.pem` `kubernetes.pem` `service-account-key.pem` `service-account.pem` `encryption-config.yaml` to /var/lib/kubernetes/
+> create the kube-apiserver.service
+
+## Configure the Kubernetes Controller Manager
+> move `kube-controller-manager.kubeconfig` to /var/lib/kubernetes/
+> create the kube-controller-manager.service
+
+## Configure the Kubernetes Scheduler
+> move `kube-scheduler.kubeconfig` to /var/lib/kubernetes/
+> create kube-scheduler.yaml
+> create the kube-controller-manager.service
+
+## Start the 3 Controller Services
+> sudo systemctl daemon-reload
+> sudo systemctl enable kube-apiserver kube-controller-manager kube-scheduler
+> sudo systemctl start kube-apiserver kube-controller-manager kube-scheduler
+
+## Enable HTTP Health Checks
+
+> curl -H "Host: kubernetes.default.svc.cluster.local" -i http://127.0.0.1/healthz
