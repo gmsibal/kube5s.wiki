@@ -23,6 +23,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > worker2-key.pem
 > worker2.pem
 ###  The Controller Manager Client Certificate
+- kube-controller-manager client certificate and private key
 ### The Kube Proxy Client Certificate
 ###  The Scheduler Client Certificate
 ###  The Kubernetes API Server Certificate
