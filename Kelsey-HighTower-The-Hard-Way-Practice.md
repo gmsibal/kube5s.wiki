@@ -15,7 +15,6 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > 192.168.56.22
 * CP bootstrap
 > -hostname=10.32.0.1
-- from cfssl gencert -ca=ca.pem -ca-key=ca-key.pem -config=ca-config.json -profile=kubernetes -hostname=${KUBERNETES_HOSTNAMES},`10.32.0.1`,192.168.56.11,192.168.56.12,192.168.56.13,127.0.0.1,10.0.2.15 kubernetes-csr.json | cfssljson -bare kubernetes
 *external IP
 > 10.0.2.15/24
 
@@ -50,4 +49,9 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 - kube-scheduler client certificate and private key
 > kube-scheduler-key.pem  kube-scheduler.pem
 ###  The Kubernetes API Server Certificate
+- the kubeapi server certificate and private key
+- generated from from cfssl gencert -ca=ca.pem -ca-key=ca-key.pem -config=ca-config.json -profile=kubernetes -hostname=${KUBERNETES_HOSTNAMES},`10.32.0.1`,192.168.56.11,192.168.56.12,192.168.56.13,127.0.0.1,10.0.2.15 kubernetes-csr.json | cfssljson -bare kubernetes
+> kubernetes-key.pem  kubernetes.pem
 ###  The Service Account Key Pair
+- kcm leverages a key pair to generate and sign service account tokens
+>service-account-key.pem  service-account.pem
