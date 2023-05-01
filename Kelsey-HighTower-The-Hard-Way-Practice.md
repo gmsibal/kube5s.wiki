@@ -66,5 +66,5 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 
 # Generating Kubernetes Configuration Files (kubeconfigs)
 ##  Kubelet configs
-
- 
+- for Kubelets the client certificate matching the Kubelet's node name must be used
+> worker1.kubeconfig
