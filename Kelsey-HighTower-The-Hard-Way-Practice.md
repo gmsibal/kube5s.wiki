@@ -55,7 +55,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ###  The Service Account Key Pair
 - kcm leverages a key pair to generate and sign service account tokens
 >service-account-key.pem  service-account.pem
-# Distribute the keys
+## Distribute the keys
 - The `kube-proxy`, `kube-controller-manager`, `kube-scheduler`, and `kubelet` client certificates will be used to generate client authentication configuration files
 ### Controller instances (kube-api)
 >  ca.pem ca-key.pem kubernetes-key.pem kubernetes.pem service-account-key.pem service-account.pem
