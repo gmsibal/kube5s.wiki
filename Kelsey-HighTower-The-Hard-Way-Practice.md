@@ -98,3 +98,9 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 > encryption-config.yaml
 ## Distribute the keys
 - copy encryption-config.yaml encryption config file to each controller  
+
+
+***
+# Bootstrapping the ETCD cluster
+## _Download _and _Install _the etcd binaries
+## _Configure _the etcd Server
