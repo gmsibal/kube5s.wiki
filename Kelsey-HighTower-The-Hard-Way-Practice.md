@@ -27,6 +27,8 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 - -key.pem = private keys
 - -.pem = public keys
 ## Certificate Authority
+>  ca-config.json (not used to create ca.pem)
+>  ca-csr.json (used to create ca.pem)
 >  ca-key.pem
 >  ca.pem
 ## Client and Server Certificates
