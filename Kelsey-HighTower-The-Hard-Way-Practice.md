@@ -147,3 +147,7 @@ I will be implementing also [Kelsey Hightower K8S The Hard Way](https://github.c
 ## Enable HTTP Health Checks
 
 > curl -H "Host: kubernetes.default.svc.cluster.local" -i http://127.0.0.1/healthz
+
+
+***
+# RBAC for kubernetes authorization
